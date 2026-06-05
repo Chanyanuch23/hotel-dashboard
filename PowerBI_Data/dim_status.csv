@@ -1,0 +1,6 @@
+staystatus,status_group,is_revenue
+CHECKED OUT,Completed,True
+CHECKED IN,In-house,False
+RESERVED,Upcoming,False
+CANCELLED,Cancelled,False
+NO SHOW,No Show,False

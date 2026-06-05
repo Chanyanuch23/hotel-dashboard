@@ -1,0 +1,4 @@
+booking_channel,channel_type,commission_pct
+OTA,Indirect,0.2
+Online Direct,Direct,0.06
+Property,Direct,0.02

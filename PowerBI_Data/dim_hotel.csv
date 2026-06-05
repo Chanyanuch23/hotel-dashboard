@@ -1,0 +1,36 @@
+hotel_name,hotel_code,status,dim_brand,country,dim_cluster
+The Ritz-Carlton Dubai,RCD001,Active,The Ritz-Carlton,UAE,Luxury
+JW Marriott Marquis Dubai,JWD002,Active,JW Marriott,UAE,Luxury
+W Dubai - The Palm,WDP003,Active,W Hotels,UAE,Luxury
+Conrad Dubai,CDD004,Active,Conrad,UAE,Luxury
+Waldorf Astoria Dubai Palm Jumeirah,WAD005,Active,Waldorf Astoria,UAE,Luxury
+Andaz Dubai The Palm,ADP006,Active,Andaz,UAE,Luxury
+Grand Hyatt Dubai,GHD007,Active,Grand Hyatt,UAE,Premium
+Park Hyatt Dubai,PHD008,Active,Park Hyatt,UAE,Premium
+Marriott Hotel Al Jaddaf Dubai,MHJ009,Active,Marriott Hotels,UAE,Premium
+Crowne Plaza Dubai Marina,CPD010,Active,Crowne Plaza,UAE,Premium
+Curio Collection by Hilton Dubai,CCD011,Inactive,Curio Collection,UAE,Premium
+DoubleTree by Hilton Dubai,DTD012,Active,DoubleTree,UAE,Midscale
+Novotel Dubai Al Barsha,NDB013,Active,Novotel,UAE,Midscale
+Mercure Dubai Barsha Heights,MBH014,Active,Mercure,UAE,Midscale
+Hampton by Hilton Dubai Airport,HHD015,Inactive,Hampton by Hilton,UAE,Midscale
+ibis Dubai Mall of the Emirates,IBM016,Active,ibis,UAE,Economy
+ibis Styles Dubai Jumeirah,ISJ017,Active,ibis Styles,UAE,Economy
+The Ritz-Carlton Muscat,RCM018,Active,The Ritz-Carlton,Oman,Luxury
+W Muscat,WMC019,Active,W Hotels,Oman,Luxury
+Waldorf Astoria Ras Al Hadd,WAR020,Active,Waldorf Astoria,Oman,Luxury
+JW Marriott Muscat,JWM021,Active,JW Marriott,Oman,Premium
+Marriott Hotel Muscat,MHM022,Active,Marriott Hotels,Oman,Premium
+Crowne Plaza Muscat OCEC,CPM023,Inactive,Crowne Plaza,Oman,Premium
+Novotel Muscat Airport,NMA024,Active,Novotel,Oman,Midscale
+Mercure Muscat,MCM025,Active,Mercure,Oman,Midscale
+ibis Muscat,IBM026,Active,ibis,Oman,Economy
+ibis Styles Muscat,ISM027,Inactive,ibis Styles,Oman,Economy
+Conrad Doha,CDQ028,Active,Conrad,Qatar,Luxury
+W Doha,WDQ029,Active,W Hotels,Qatar,Luxury
+Andaz Doha,ADQ030,Active,Andaz,Qatar,Luxury
+JW Marriott Doha,JWQ031,Active,JW Marriott,Qatar,Premium
+Marriott Marquis City Center Doha,MMD032,Active,Marriott Hotels,Qatar,Premium
+Crowne Plaza Doha - The Business Park,CPQ033,Inactive,Crowne Plaza,Qatar,Premium
+Novotel Doha,NDQ034,Active,Novotel,Qatar,Midscale
+ibis Doha,IBD035,Active,ibis,Qatar,Economy
